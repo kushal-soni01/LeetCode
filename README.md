@@ -138,6 +138,7 @@ Solutions organized by the approach used to solve each problem.
 | [72. Edit Distance](./72-Edit-Distance/) |
 | [115. Distinct Subsequences](./115-Distinct-Subsequences/) |
 | [120. Triangle](./120-Triangle/) |
+| [416. Partition Equal Subset Sum](./416-Partition-Equal-Subset-Sum/) |
 | [486. Predict the Winner](./486-Predict-the-Winner/) |
 | [509. Fibonacci Number](./509-Fibonacci-Number/) |
 | [516. Longest Palindromic Subsequence](./516-Longest-Palindromic-Subsequence/) |
