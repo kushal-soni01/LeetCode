@@ -295,6 +295,13 @@ Solutions organized by the approach used to solve each problem.
 
 ---
 
+<!-- leetlens:section=Linear Scan With Character Shift -->
+| **Linear Scan With Character Shift** |
+|---|
+| [1844. Replace All Digits with Characters](./1844-Replace-All-Digits-with-Characters/) |
+
+---
+
 <!-- leetlens:section=Linear Scan With Conditional Checks -->
 | **Linear Scan With Conditional Checks** |
 |---|
