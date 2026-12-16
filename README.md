@@ -147,7 +147,6 @@ Solutions organized by the approach used to solve each problem.
 | [940. Distinct Subsequences II](./940-Distinct-Subsequences-II/) |
 | [1092. Shortest Common Supersequence](./1092-Shortest-Common-Supersequence/) |
 | [1621. Number of Sets of K Non Overlapping Line Segments](./1621-Number-of-Sets-of-K-Non-Overlapping-Line-Segments/) |
-| [2088. Count Fertile Pyramids in a Land](./2088-Count-Fertile-Pyramids-in-a-Land/) |
 | [3987. Minimum Total Cost to Process All Elements](./3987-Minimum-Total-Cost-to-Process-All-Elements/) |
 
 ---
@@ -315,6 +314,13 @@ Solutions organized by the approach used to solve each problem.
 | **Linear Scan With Early Return** |
 |---|
 | [3978. Unique Middle Element](./3978-Unique-Middle-Element/) |
+
+---
+
+<!-- leetlens:section=Linear Scan With Rectangle Expansion -->
+| **Linear Scan With Rectangle Expansion** |
+|---|
+| [1992. Find All Groups of Farmland](./1992-Find-All-Groups-of-Farmland/) |
 
 ---
 
@@ -501,6 +507,7 @@ Solutions organized by the approach used to solve each problem.
 | [1679. Max Number of K Sum Pairs](./1679-Max-Number-of-K-Sum-Pairs/) |
 | [1926. Nearest Exit from Entrance in Maze](./1926-Nearest-Exit-from-Entrance-in-Maze/) |
 | [1979. Find Greatest Common Divisor of Array](./1979-Find-Greatest-Common-Divisor-of-Array/) |
+| [2088. Count Fertile Pyramids in a Land](./2088-Count-Fertile-Pyramids-in-a-Land/) |
 | [2215. Find the Difference of Two Arrays](./2215-Find-the-Difference-of-Two-Arrays/) |
 | [2265. Count Nodes Equal to Average of Subtree](./2265-Count-Nodes-Equal-to-Average-of-Subtree/) |
 | [2390. Removing Stars From a String](./2390-Removing-Stars-From-a-String/) |
