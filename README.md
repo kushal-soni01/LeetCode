@@ -147,7 +147,6 @@ Solutions organized by the approach used to solve each problem.
 | [940. Distinct Subsequences II](./940-Distinct-Subsequences-II/) |
 | [1092. Shortest Common Supersequence](./1092-Shortest-Common-Supersequence/) |
 | [1621. Number of Sets of K Non Overlapping Line Segments](./1621-Number-of-Sets-of-K-Non-Overlapping-Line-Segments/) |
-| [3738. Longest Non-Decreasing Subarray After Replacing at Most One Element](./3738-Longest-Non-Decreasing-Subarray-After-Replacing-at-Most-One-Element/) |
 | [3987. Minimum Total Cost to Process All Elements](./3987-Minimum-Total-Cost-to-Process-All-Elements/) |
 
 ---
@@ -473,6 +472,13 @@ Solutions organized by the approach used to solve each problem.
 
 ---
 
+<!-- leetlens:section=Two-pointer Linear Scan -->
+| **Two-pointer Linear Scan** |
+|---|
+| [1961. Check If String Is a Prefix of Array](./1961-Check-If-String-Is-a-Prefix-of-Array/) |
+
+---
+
 <!-- leetlens:section=Unknown -->
 | **Unknown** |
 |---|
@@ -517,6 +523,7 @@ Solutions organized by the approach used to solve each problem.
 | [3514. Number of Unique XOR Triplets II](./3514-Number-of-Unique-XOR-Triplets-II/) |
 | [3568. Minimum Moves to Clean the Classroom](./3568-Minimum-Moves-to-Clean-the-Classroom/) |
 | [3699. Number of ZigZag Arrays I](./3699-Number-of-ZigZag-Arrays-I/) |
+| [3738. Longest Non Decreasing Subarray After Replacing at Most One Element](./3738-Longest-Non-Decreasing-Subarray-After-Replacing-at-Most-One-Element/) |
 | [3867. Sum of GCD of Formed Pairs](./3867-Sum-of-GCD-of-Formed-Pairs/) |
 | [3875. Construct Uniform Parity Array I](./3875-Construct-Uniform-Parity-Array-I/) |
 | [3903. Smallest Stable Index I](./3903-Smallest-Stable-Index-I/) |
