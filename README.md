@@ -19,6 +19,7 @@ Solutions organized by the approach used to solve each problem.
 | [33. Search in Rotated Sorted Array](./33-Search-in-Rotated-Sorted-Array/) |
 | [153. Find Minimum in Rotated Sorted Array](./153-Find-Minimum-in-Rotated-Sorted-Array/) |
 | [162. Find Peak Element](./162-Find-Peak-Element/) |
+| [278. First Bad Version](./278-First-Bad-Version/) |
 | [374. Guess Number Higher or Lower](./374-Guess-Number-Higher-or-Lower/) |
 | [540. Single Element in a Sorted Array](./540-Single-Element-in-a-Sorted-Array/) |
 | [700. Search in a Binary Search Tree](./700-Search-in-a-Binary-Search-Tree/) |
