@@ -1,8 +1,8 @@
 <!-- leetlens:questionId=1961 -->
-<!-- leetlens:approach=Two-pointer linear scan -->
+<!-- leetlens:approach=Iterative concatenation using StringBuilder -->
 <!-- leetlens:difficulty=Easy -->
 <!-- leetlens:language=java -->
-<!-- leetlens:pushedAt=1797701457997 -->
+<!-- leetlens:pushedAt=1798809113589 -->
 
 # [1961. Check If String Is a Prefix of Array](https://leetcode.com/problems/Check-If-String-Is-a-Prefix-of-Array/)
 
@@ -22,20 +22,23 @@ Given a string s and an array of strings words , determine whether s is a prefix
 ## Examples
 
 ```
-Input: "iloveleetcode"
-Output: ["i","love","leetcode","apples"]
+Input: s = "iloveleetcode", words = ["i","love","leetcode","apples"]
+Output: true
 ```
 
 ```
-Input: "iloveleetcode"
-Output: ["apples","i","love","leetcode"]
+Input: s = "iloveleetcode", words = ["apples","i","love","leetcode"]
+Output: false
 ```
 
 ---
 
 ## Constraints
 
-- 1 <= words.length <= 100 1 <= words[i].length <= 20 1 <= s.length <= 1000 words[i] and s consist of only lowercase English letters.
+- 1 <= words.length <= 100
+- 1 <= words[i].length <= 20
+- 1 <= s.length <= 1000
+- words[i] and s consist of only lowercase English letters.
 
 ---
 
@@ -43,7 +46,7 @@ Output: ["apples","i","love","leetcode"]
 
 | Field | Value |
 |---|---|
-| Approach | Two-pointer linear scan |
+| Approach | Two‑pointer character comparison without extra string |
 | Time Complexity | O(n) |
 | Space Complexity | O(1) |
 
@@ -51,9 +54,10 @@ Output: ["apples","i","love","leetcode"]
 
 ## Top Companies
 
-| Company | Frequency |
+| Company | Relative frequency score |
 |---|---|
-| Uber | 3 |
+| Uber | 69.5 |
+| tcs | 44.9 |
 
 ---
 
