@@ -68,6 +68,13 @@ Solutions organized by the approach used to solve each problem.
 
 ---
 
+<!-- leetlens:section=Constant-time Check Of First Two Edges -->
+| **Constant-time Check Of First Two Edges** |
+|---|
+| [1791. Find Center of Star Graph](./1791-Find-Center-of-Star-Graph/) |
+
+---
+
 <!-- leetlens:section=Counting Frequency And Constructing Palindrome -->
 | **Counting Frequency And Constructing Palindrome** |
 |---|
