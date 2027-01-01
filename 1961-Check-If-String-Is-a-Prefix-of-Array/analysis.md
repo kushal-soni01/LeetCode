@@ -4,27 +4,27 @@
 
 | Field | Value |
 |---|---|
-| **Approach Used** | Two-pointer linear scan |
+| **Approach Used** | Iterative concatenation using StringBuilder |
 | **Time Complexity** | `O(n)` |
-| **Space Complexity** | `O(1)` |
+| **Space Complexity** | `O(n)` |
 | **Language** | java |
 
 ---
 
 ## Optimization Available
 
-Compare characters while iterating through words without building the concatenated string, achieving O(1) extra space while keeping O(n) time
+Replace the StringBuilder with an index that walks through `s` while iterating `words`, comparing characters directly to achieve O(1) extra space.
 
 ### Target Options
 
-**Time-Optimal: Two-pointer linear scan**
+**Time-Optimal: Two‑pointer character comparison without extra string**
 
 | Dimension | Complexity |
 |---|---|
 | Time | `O(n)` |
 | Space | `O(1)` |
 
-n≤1000 allows a single pass over characters, giving linear time with constant extra memory
+Scanning each character of the words once matches s in linear time while only storing a couple of indices
 
 
 
@@ -32,19 +32,19 @@ n≤1000 allows a single pass over characters, giving linear time with constant 
 
 ## Code Readability
 
-**Score:** [****-] (4/5)
+**Score:** [*****] (5/5)
 
-Names are clear and logic straightforward, but using StringBuilder adds unnecessary space
+The code is neatly indented, uses clear variable names, and has no superfluous lines. Good spacing. Note: Adding comments would further showcase your thought process.
 
 ---
 
 ## Interviewer's Perspective
 
 **Verdict:**
-The candidate implemented a correct linear‑time solution but relied on a StringBuilder, incurring O(n) extra memory. While the code is easy to read and handles early termination, it does not achieve the optimal O(1) space. Overall the approach is functional but not optimal for a memory‑constrained interview.
+The candidate provided a correct solution that builds the prefix using a StringBuilder, achieving linear time but using linear extra space. While functionally sound, a more space‑efficient approach exists by comparing characters on the fly. Overall, the implementation demonstrates solid understanding of basic string handling.
 
 **Likely Follow-Up Question:**
-> Can you modify your solution to eliminate the StringBuilder and achieve O(1) auxiliary space?
+> Can you explain how you would modify the loop to compare characters of `s` with each word directly, avoiding the `StringBuilder` entirely?
 
 ---
 <p align="center">
