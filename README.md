@@ -445,6 +445,7 @@ Solutions organized by the approach used to solve each problem.
 | [151. Reverse Words in a String](./151-Reverse-Words-in-a-String/) |
 | [1071. Greatest Common Divisor of Strings](./1071-Greatest-Common-Divisor-of-Strings/) |
 | [1668. Maximum Repeating Substring](./1668-Maximum-Repeating-Substring/) |
+| [1961. Check If String Is a Prefix of Array](./1961-Check-If-String-Is-a-Prefix-of-Array/) |
 | [3612. Process String with Special Operations I](./3612-Process-String-with-Special-Operations-I/) |
 
 ---
@@ -469,13 +470,6 @@ Solutions organized by the approach used to solve each problem.
 | [1768. Merge Strings Alternately](./1768-Merge-Strings-Alternately/) |
 | [2095. Delete the Middle Node of a Linked List](./2095-Delete-the-Middle-Node-of-a-Linked-List/) |
 | [2130. Maximum Twin Sum of a Linked List](./2130-Maximum-Twin-Sum-of-a-Linked-List/) |
-
----
-
-<!-- leetlens:section=Two-pointer Linear Scan -->
-| **Two-pointer Linear Scan** |
-|---|
-| [1961. Check If String Is a Prefix of Array](./1961-Check-If-String-Is-a-Prefix-of-Array/) |
 
 ---
 
