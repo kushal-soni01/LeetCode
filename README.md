@@ -339,6 +339,13 @@ Solutions organized by the approach used to solve each problem.
 
 ---
 
+<!-- leetlens:section=Linear Scan With Two Variables Tracking Max And Second Max -->
+| **Linear Scan With Two Variables Tracking Max And Second Max** |
+|---|
+| [1796. Second Largest Digit in a String](./1796-Second-Largest-Digit-in-a-String/) |
+
+---
+
 <!-- leetlens:section=Modified Prefix Product Calculation -->
 | **Modified Prefix Product Calculation** |
 |---|
