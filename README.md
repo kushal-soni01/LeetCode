@@ -304,6 +304,13 @@ Solutions organized by the approach used to solve each problem.
 
 ---
 
+<!-- leetlens:section=Linear Scan Tracking Maximum And Second Maximum Digit -->
+| **Linear Scan Tracking Maximum And Second Maximum Digit** |
+|---|
+| [1796. Second Largest Digit in a String](./1796-Second-Largest-Digit-in-a-String/) |
+
+---
+
 <!-- leetlens:section=Linear Scan With Character Shift -->
 | **Linear Scan With Character Shift** |
 |---|
@@ -336,13 +343,6 @@ Solutions organized by the approach used to solve each problem.
 | **Linear Scan With Two Dynamic Lists** |
 |---|
 | [3069. Distribute Elements Into Two Arrays I](./3069-Distribute-Elements-Into-Two-Arrays-I/) |
-
----
-
-<!-- leetlens:section=Linear Scan With Two Variables Tracking Max And Second Max -->
-| **Linear Scan With Two Variables Tracking Max And Second Max** |
-|---|
-| [1796. Second Largest Digit in a String](./1796-Second-Largest-Digit-in-a-String/) |
 
 ---
 
