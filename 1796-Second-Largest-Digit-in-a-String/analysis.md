@@ -4,7 +4,7 @@
 
 | Field | Value |
 |---|---|
-| **Approach Used** | Linear scan with two variables tracking max and second max |
+| **Approach Used** | Linear scan tracking maximum and second maximum digit |
 | **Time Complexity** | `O(n)` |
 | **Space Complexity** | `O(1)` |
 | **Language** | java |
@@ -20,26 +20,26 @@ This solution achieves the theoretical optimum for this problem.
 | Time | `O(n)` |
 | Space | `O(1)` |
 
-Scanning each character once is necessary and uses constant extra memory
+Scanning each character once is necessary (n≤500) and yields O(n) time with O(1) extra space
 
 
 ---
 
 ## Code Readability
 
-**Score:** [*****] (5/5)
+**Score:** [****-] (4/5)
 
-You use concise variable names (mx, smx, i, c, digit) and clean indentation, making the logic easy to follow
+Your variable names (mx, smx, i, c, digit) are short but clear for this simple task, and the indentation is consistent, though more descriptive names could aid readability
 
 ---
 
 ## Interviewer's Perspective
 
 **Verdict:**
-You correctly iterate through the string, ignore letters, and keep the largest and second‑largest digits using two integer variables, achieving O(n) time and O(1) space.
+You correctly iterate through the string once, ignore letters, and maintain the two largest digits using only a few integers, achieving O(n) time and O(1) space, which is optimal for the given constraints.
 
 **Likely Follow-Up Question:**
-> Why do you check `digit < mx && digit > smx` before updating `smx` instead of updating it unconditionally when `digit != mx`?
+> Can you explain why the condition `digit < mx && digit > smx` is necessary instead of just `digit > smx`?
 
 ---
 <p align="center">
