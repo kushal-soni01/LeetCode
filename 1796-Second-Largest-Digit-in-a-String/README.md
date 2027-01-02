@@ -1,8 +1,8 @@
 <!-- leetlens:questionId=1796 -->
-<!-- leetlens:approach=Linear scan with two variables tracking max and second max -->
+<!-- leetlens:approach=Linear scan tracking maximum and second maximum digit -->
 <!-- leetlens:difficulty=Easy -->
 <!-- leetlens:language=java -->
-<!-- leetlens:pushedAt=1798874741188 -->
+<!-- leetlens:pushedAt=1798878834893 -->
 
 # [1796. Second Largest Digit in a String](https://leetcode.com/problems/Second-Largest-Digit-in-a-String/)
 
@@ -43,7 +43,7 @@ Output: -1
 
 | Field | Value |
 |---|---|
-| Approach | Linear scan with two variables tracking max and second max |
+| Approach | Linear scan tracking maximum and second maximum digit |
 | Time Complexity | O(n) |
 | Space Complexity | O(1) |
 
